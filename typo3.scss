@@ -1,0 +1,99 @@
+@import "sass/bootstrap/functions";
+
+//VARIABLES OVERRIDE
+
+$container-max-widths: (
+    sm: 540px,
+    md: 720px,
+    lg: 1096px,
+    xl: 1500px,
+    xxl: 1640px
+);
+
+@import "sass/bootstrap/variables";
+@import "sass/bootstrap/mixins";
+@import "sass/bootstrap/utilities";
+
+@import "sass/bootstrap/root";
+@import "sass/bootstrap/reboot";
+@import "sass/bootstrap/type";
+@import "sass/bootstrap/images";
+//@import "sass/bootstrap/containers";
+@import "sass/bootstrap/grid";
+
+//@import "sass/bootstrap/helpers";
+//@import "sass/bootstrap/utilities/api";
+@import "sass/bootstrap/transitions";
+//@import "sass/bootstrap/accordion";
+@import "sass/bootstrap/modal";
+
+/*!
+Theme Name:His_he
+Theme URI: https://underscores.me/
+Author: Automattic
+Author URI: https://automattic.com/
+Description: HIS-HE Theme
+Version: 1.0.0
+Tested up to: 5.4
+Requires PHP: 5.6
+License: GNU General Public License v2 or later
+License URI: LICENSE
+Text Domain:His_he
+Tags: custom-background, custom-logo, custom-menu, featured-images, threaded-comments, translation-ready
+
+--------------------------------------------------------------*/
+
+@import "sass/fonts";
+
+// Import variables and mixins.
+@import "sass/abstracts/abstracts";
+
+/*--------------------------------------------------------------
+# Generic
+--------------------------------------------------------------*/
+
+/* Normalize
+--------------------------------------------- */
+@import "sass/generic/normalize";
+
+/* Box sizing
+--------------------------------------------- */
+@import "sass/generic/box-sizing";
+
+/*--------------------------------------------------------------
+# Base
+--------------------------------------------------------------*/
+@import "sass/base/base";
+
+/*--------------------------------------------------------------
+# Layouts
+--------------------------------------------------------------*/
+// @import "sass/layouts/content-sidebar"; // Uncomment this line for a sidebar on right side of your content.
+// @import "sass/layouts/sidebar-content"; // Uncomment this line for a sidebar on left side of your content.
+
+/*--------------------------------------------------------------
+# Components
+--------------------------------------------------------------*/
+@import "sass/components/components";
+
+/*--------------------------------------------------------------
+# Plugins
+--------------------------------------------------------------*/
+
+/* Jetpack infinite scroll
+--------------------------------------------- */
+//@import "sass/plugins/jetpack/infinite-scroll";
+
+@import "sass/plugins/forms";
+
+/*--------------------------------------------------------------
+# Utilities
+--------------------------------------------------------------*/
+
+/* Accessibility
+--------------------------------------------- */
+@import "sass/utilities/accessibility";
+
+/* Alignments
+--------------------------------------------- */
+@import "sass/utilities/alignments";

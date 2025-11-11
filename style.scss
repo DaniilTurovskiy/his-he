@@ -1,0 +1,81 @@
+/*!
+Theme Name:His_he
+Author: Christoph Düsterbeck
+Author URI: https://klartxt.de/
+Description: HIS-HE Theme
+Version: 1.0.0
+Tested up to: 5.4
+Requires PHP: 5.6
+License: GNU General Public License v2 or later
+License URI: LICENSE
+Text Domain:His_he
+Tags: custom-background, custom-logo, custom-menu, featured-images, threaded-comments, translation-ready
+
+--------------------------------------------------------------*/
+
+@import "sass/fonts";
+
+// Import variables and mixins.
+@import "sass/abstracts/abstracts";
+
+/*--------------------------------------------------------------
+# Generic
+--------------------------------------------------------------*/
+
+/* Normalize
+--------------------------------------------- */
+@import "sass/generic/normalize";
+
+/* Box sizing
+--------------------------------------------- */
+@import "sass/generic/box-sizing";
+
+/*--------------------------------------------------------------
+# Base
+--------------------------------------------------------------*/
+@import "sass/base/base";
+
+/*--------------------------------------------------------------
+# Layouts
+--------------------------------------------------------------*/
+// @import "layouts/content-sidebar"; // Uncomment this line for a sidebar on right side of your content.
+// @import "layouts/sidebar-content"; // Uncomment this line for a sidebar on left side of your content.
+@import "sass/layouts/search";
+
+/*--------------------------------------------------------------
+# Components
+--------------------------------------------------------------*/
+@import "sass/components/components";
+
+/*--------------------------------------------------------------
+# Plugins
+--------------------------------------------------------------*/
+
+/* Jetpack infinite scroll
+--------------------------------------------- */
+//@import "plugins/jetpack/infinite-scroll";
+
+@import "sass/plugins/forms";
+@import "sass/plugins/um-overrides";
+
+/*--------------------------------------------------------------
+# Utilities
+--------------------------------------------------------------*/
+
+/* Accessibility
+--------------------------------------------- */
+@import "sass/utilities/accessibility";
+
+/* Alignments
+--------------------------------------------- */
+@import "sass/utilities/alignments";
+
+/* Alignments
+--------------------------------------------- */
+@import "sass/blocks/text-and-bild", "sass/blocks/faq", "sass/blocks/content-square", 
+"sass/blocks/content-square-icon", "sass/blocks/slick-container", "sass/blocks/employee", 
+"sass/blocks/employee-show", "sass/blocks/header-slider", "sass/blocks/wp_button", 
+"sass/blocks/media-overview", "sass/blocks/event-list";
+
+
+@import "sass/fixes";
